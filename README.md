@@ -1,11 +1,11 @@
-# 🤖 RepairAI
+#  RepairAI
 
 An AI-powered coding agent that can **inspect, run, debug, and repair code automatically**.  
 It takes **natural language instructions**, uses tools to explore a project, executes files, and applies fixes until the problem is resolved.  
 
 ---
 
-## ✨ Features
+##  Features
 - 🔍 Inspect project structure and file contents  
 - ▶️ Run Python files with custom arguments  
 - 📝 Modify and write new code files  
@@ -14,7 +14,7 @@ It takes **natural language instructions**, uses tools to explore a project, exe
 
 ---
 
-## 🚀 Demo
+##  Demo
 ![RepairAI Interface](screenshot.png)
 ### Intentional Bug
 We broke the calculator project so it evaluated `3 + 7 * 2` as `20` (wrong, because of left-to-right evaluation).
@@ -59,7 +59,7 @@ uv run calculator/main.py "3 + 7 * 2"
 
 ---
 
-## 📂 Repo Structure
+##  Repo Structure
 RepairAI/
 │── main.py                  # Main agent loop
 │── functions/               # Tool implementations
@@ -74,7 +74,7 @@ RepairAI/
 
 ---
 
-## 📖 How It Works
+##  How It Works
 1. **Natural Language Input** → User gives a plain instruction.  
 2. **Agent Planning** → LLM decides which tools to call.  
 3. **Execution** → Functions run (read files, execute code, etc.).  
@@ -83,7 +83,7 @@ RepairAI/
 
 ---
 
-## 🔮 Future Ideas
+##  Future Ideas
 - Add **unit test generation** to validate fixes.  
 - Expand beyond calculators to **web apps, APIs, ML models**.  
 - Integrate with **Git commits** so fixes are versioned.  
